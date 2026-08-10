@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranav | AI & ML Student / Developer & Problem Solver</title>
+    <meta name="description"
+        content="Portfolio of Pranav, CSE (AI & ML) student at SRM Institute of Science and Technology, Ramapuram. Showcasing AI/ML projects, web development, and n8n automation.">
+    <meta name="keywords"
+        content="Pranav, SRM Institute of Science and Technology, AI Student, Machine Learning, Python, Web Development, Portfolio">
+
+    <!-- Open Graph Meta -->
+    <meta property="og:title" content="Pranav | AI & ML Student Portfolio">
+    <meta property="og:description"
+        content="Turning what I learn into practical projects. Exploring AI, automation, and web development.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts (Outfit & Plus Jakarta Sans & Fira Code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Organic Earthtone CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <!-- Organic Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Subtle Ambient Backdrop -->
+    <div class="ambient-glow"></div>
+
+    <!-- Navigation Header -->
+    <header class="beige-header">
+        <div class="nav-container">
+            <a href="#hero" class="brand-logo">
+                <span class="logo-icon"><i data-lucide="sparkles"></i></span>
+                <span class="logo-text">PRANAV<span class="highlight">.</span></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#learning" class="nav-link">Learning</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    <span class="status-text">SRM IST, Ramapuram</span>
+                </div>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="hero-content">
+                <div class="badge-pill">
+                    <i data-lucide="graduation-cap"></i>
+                    <span>B.Tech CSE (AI & ML Specialization)</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Pranav — AI & ML Student / <br>
+                    <span class="coral-highlight">Developer & Problem Solver</span>
+                </h1>
+
+                <p class="hero-description">
+                    Turning what I learn into practical projects. Exploring Artificial Intelligence,
+                    workflow automation, and web development with a focus on clean logic and practical execution.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i data-lucide="mail"></i>
+                        <span>Contact Me</span>
+                    </a>
+                    <a href="{{ url_for('static', filename='ResumePK.pdf') }}" target="_blank" rel="noopener"
+                        class="btn btn-coral">
+                        <i data-lucide="file-text"></i>
+                        <span>View Resume</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/pranavkiyer/" target="_blank" rel="noopener" class="btn btn-icon"
+                        title="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                </div>
+
+                <!-- Info Grid -->
+                <div class="hero-info-grid">
+                    <div class="info-card">
+                        <div class="info-title">SRM Institute</div>
+                        <div class="info-sub">Ramapuram Campus</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-title">Specialization</div>
+                        <div class="info-sub">AI & Machine Learning</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-title">Focus Area</div>
+                        <div class="info-sub">AI, Automation & Web</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="section-header center">
+                <span class="section-subtitle">BACKGROUND & PHILOSOPHY</span>
+                <h2 class="section-title">Driven by Curiosity & <span class="coral-highlight">Logical Thinking</span>
+                </h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card beige-card hover-glow">
+                    <div class="earth-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3>Academic Foundation</h3>
+                    <p>
+                        Currently pursuing B.Tech in Computer Science & Engineering with a specialization in AI & ML at
+                        SRM Institute of Science and Technology, Ramapuram.
+                    </p>
+                </div>
+
+                <div class="about-card beige-card hover-glow">
+                    <div class="earth-icon">
+                        <i data-lucide="cpu"></i>
+                    </div>
+                    <h3>Artificial Intelligence</h3>
+                    <p>
+                        Fascinated by neural networks, Natural Language Processing (NLP), and Computer Vision techniques
+                        that bridge theory into functional intelligent software.
+                    </p>
+                </div>
+
+                <div class="about-card beige-card hover-glow">
+                    <div class="earth-icon">
+                        <i data-lucide="workflow"></i>
+                    </div>
+                    <h3>Automation & Tools</h3>
+                    <p>
+                        Streamlining workflows using n8n integrations, REST APIs, and Docker containerization to build
+                        efficient end-to-end automated pipelines.
+                    </p>
+                </div>
+
+                <div class="about-card beige-card hover-glow">
+                    <div class="earth-icon">
+                        <i data-lucide="lightbulb"></i>
+                    </div>
+                    <h3>Continuous Growth</h3>
+                    <p>
+                        Dedicated to algorithm design, continuous hands-on learning, and refining UI/UX design
+                        fundamentals
+                        to create thoughtful user experiences.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="projects" class="section projects-section">
+            <div class="section-header">
+                <div>
+                    <span class="section-subtitle">FEATURED WORK</span>
+                    <h2 class="section-title">Practical <span class="coral-highlight">Projects</span></h2>
+                </div>
+                <div class="filter-group" id="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="aiml">AI / ML</button>
+                    <button class="filter-btn" data-filter="web">Web Dev</button>
+                    <button class="filter-btn" data-filter="tools">Automation</button>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+                <div class="grid-loading">
+                    <div class="spinner"></div>
+                    <p>Loading projects...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Currently Learning Section -->
+        <section id="learning" class="section learning-section">
+            <div class="section-header center">
+                <span class="section-subtitle">ACTIVE EXPLORATIONS</span>
+                <h2 class="section-title">Currently <span class="coral-highlight">Learning</span></h2>
+            </div>
+
+            <div class="learning-grid" id="learning-grid">
+                <!-- Populated dynamically via JS API -->
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="section-header center">
+                <span class="section-subtitle">SKILL MATRIX</span>
+                <h2 class="section-title">Technical <span class="coral-highlight">Proficiency</span></h2>
+            </div>
+
+            <div class="skills-grid" id="skills-grid">
+                <!-- Populated dynamically via JS API -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="contact-wrapper beige-card">
+                <div class="contact-info">
+                    <span class="section-subtitle">GET IN TOUCH</span>
+                    <h2 class="section-title">Let's Connect & <br><span class="coral-highlight">Collaborate</span></h2>
+                    <p class="contact-desc">
+                        I am always open to discussing AI projects, web development, workflow automation, or internship
+                        opportunities.
+                        Feel free to drop me a message!
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                            </div>
+                            <div>
+                                <span class="detail-label">Email</span>
+                                <a href="mailto:pranav.iyer.k@gmail.com"
+                                    class="detail-value">pranav.iyer.k@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <span class="detail-label">Location</span>
+                                <span class="detail-value">Chennai, India</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                            </div>
+                            <div>
+                                <span class="detail-label">GitHub Repository</span>
+                                <a href="https://github.com/Pranavvvvv13" target="_blank" rel="noopener"
+                                    class="detail-value">github.com/Pranavvvvv13</a>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </div>
+                            <div>
+                                <span class="detail-label">LinkedIn Profile</span>
+                                <a href="https://www.linkedin.com/in/pranavkiyer/" target="_blank" rel="noopener"
+                                    class="detail-value">linkedin.com/in/pranavkiyer</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Alex Johnson"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                placeholder="alex@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" class="form-input form-textarea" rows="4"
+                                placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-coral btn-full" id="submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-send-icon"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+
+                        <div id="form-status" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="beige-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-text">PRANAV<span class="highlight">.</span></span>
+                <p>CSE (AI & ML) Student at SRM Institute of Science and Technology, Ramapuram.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/pranavkiyer/" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>LinkedIn</a>
+                <a href="mailto:pranav.iyer.k@gmail.com"><i data-lucide="mail"></i> Email</a>
+                <a href="#hero" class="back-to-top" title="Back to top"><i data-lucide="arrow-up"></i> Top</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pranav. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true">
+        <div class="modal-card beige-card">
+            <button class="modal-close" id="modal-close" aria-label="Close modal">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body" id="modal-body">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Organic Flow Background Script -->
+    <script src="{{ url_for('static', filename='js/organic-flow.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>
